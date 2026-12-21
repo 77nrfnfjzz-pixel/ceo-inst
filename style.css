@@ -270,7 +270,7 @@ footer {
 }
 
 .home-card:focus-visible {
-    outline: 3px solid #3b82f6;
+    outline: 3px solid #17315a;
     outline-offset: 3px;
 }
 
@@ -363,6 +363,28 @@ main:has(> table) td img {
     height: auto;
     margin: 0 auto;
     border-radius: 8px;
+}
+
+main:has(> table) td a,
+main:has(> table) td a:visited {
+    display: inline-block;
+    padding: 9px 12px;
+    color: #ffffff;
+    background: #2563eb;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+main:has(> table) td a:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+main:has(> table) td a:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
 }
 
 @media (max-width: 700px) {
