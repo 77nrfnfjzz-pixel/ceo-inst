@@ -318,3 +318,64 @@ footer {
     font-size: 24px;
     color: #35456b;
 }
+
+main:has(> table) {
+    display: block;
+    width: 100%;
+}
+
+main:has(> table) > h1,
+main:has(> table) > h2 {
+    text-align: center;
+}
+
+main:has(> table) > table {
+    width: 100%;
+    max-width: 1100px;
+    margin: 24px auto;
+    border-collapse: collapse;
+    overflow: hidden;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+}
+
+main:has(> table) th,
+main:has(> table) td {
+    padding: 14px 12px;
+    border: 1px solid #e2e8f0;
+    text-align: center;
+    line-height: 1.5;
+}
+
+main:has(> table) th {
+    color: #ffffff;
+    background: #334155;
+}
+
+main:has(> table) tr:nth-child(even) {
+    background: #f1f5f9;
+}
+
+main:has(> table) td img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+@media (max-width: 700px) {
+    main:has(> table) {
+        padding: 20px 12px 32px;
+    }
+
+    main:has(> table) > table {
+        font-size: 14px;
+    }
+
+    main:has(> table) th,
+    main:has(> table) td {
+        padding: 10px 8px;
+    }
+}
