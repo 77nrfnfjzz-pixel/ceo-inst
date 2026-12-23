@@ -496,6 +496,10 @@ main:has(> table) td a:focus-visible {
     text-decoration: none;
 }
 
+#contact a:hover {
+    color:#557ff1;
+}
+
 
 @media (max-width: 700px) {
     #main-content {
