@@ -9,62 +9,12 @@ body {
     flex-direction: column;
     font-family: Arial, sans-serif;
     color: #1f2933;
-    background: linear-gradient(135deg, #eef2ff, #f8fafc);
+    background-color: #e8f1ff;
+    background-image: url("static/img/main-doodles.svg"), linear-gradient(135deg, #e0eafe 0%, #f8fafc 55%, #dbeafe 100%);
+    background-repeat: repeat, no-repeat;
+    background-size: 420px 340px, 100% 100%;
     font-size: 16px;
     font-family: 'Inter', sans-serif;
-}
-
-header {
-    display: grid;
-    grid-template-columns: minmax(200px, 1fr) auto minmax(200px, 1fr);
-    align-items: center;
-    gap: 20px;
-    padding: 24px;
-    color: #000000;
-    background: #1e293b;
-    text-align: center;
-}
-
-header h1 {
-    grid-column: 2;
-    grid-row: 1;
-    justify-self: center;
-    margin: 0;
-    font-size: 32px;
-    white-space: nowrap;
-}
-
-nav {
-    grid-column: 1;
-    grid-row: 1;
-}
-
-#shareButton {
-    grid-column: 3;
-    grid-row: 1;
-}
-
-nav ul {
-    display: flex;
-    justify-content: center;
-    gap: 12px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-
-nav a {
-    display: block;
-    padding: 10px 18px;
-    color: #ffffff;
-    background: #334155;
-    border-radius: 8px;
-    text-decoration: none;
-    transition: 0.2s ease;
-}
-
-nav a:hover {
-    background: #475569;
 }
 
 main {
@@ -117,45 +67,12 @@ article strong {
 }
 
 @media (max-width: 600px) {
-    header {
-        grid-template-columns: 1fr;
-        gap: 12px;
-    }
-
-    header h1 {
-        position: static;
-        grid-column: 1;
-        grid-row: auto;
-        transform: none;
-        font-size: 26px;
-        white-space: normal;
-    }
-
-    nav,
-    #shareButton {
-        grid-column: 1;
-        grid-row: auto;
-    }
-
-    #shareButton {
-        justify-self: center;
-    }
-
-    nav ul {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    nav a {
-        min-width: 140px;
-        text-align: center;
-    }
-
     main {
         grid-template-columns: 1fr;
         padding: 20px 12px 32px;
     }
 }
+
 button {
     background-color: #4CAF50;
     color: white;
@@ -166,48 +83,4 @@ button {
 button:hover {
     background-color: #408244;
     font-weight: bold;
-}
-#shareButton {
-    justify-self: end;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 42px;
-    padding: 10px 18px;
-    color: #ffffff;
-    background: #334155;
-    border: 1px solid #475569;
-    border-radius: 8px;
-    font-size: 15px;
-    font-weight: 700;
-    cursor: pointer;
-    transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-#shareButton:hover {
-    background: #475569;
-    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.25);
-    transform: translateY(-1px);
-}
-
-#shareButton:active {
-    transform: translateY(0);
-}
-
-#shareButton:focus-visible {
-    outline: 3px solid #93c5fd;
-    outline-offset: 3px;
-}
-header {
-background-color: #f2f2f2;
-    padding: 20px;
-    text-align: center;
-}
-footer {
-    background-color: #f2f2f2;
-    padding: 20px;
-    width: 100%;
-    font-weight: bold;
-    text-align: center;
-    margin-top: auto;
 }

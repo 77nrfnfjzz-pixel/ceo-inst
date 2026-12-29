@@ -13,8 +13,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Онлайн тести на кмітливість та логіку - Спробуй прямо зараз</title>
-    <<meta name="description" content="Онлайн тести на кмітливість та логіку. Перевір свої навички та розвивай логічне мислення. Спробуй прямо зараз! Зручний перегляд популярних фільмів та бронювання квитків на концерти та події. Також дізнайся про планети нашої Сонячної системи та їхні цікаві факти. І найдивовижні тварини світу, їхні особливості та магічні історії.">
+    <meta name="description" content="Онлайн тести на кмітливість та логіку. Перевір свої навички та розвивай логічне мислення. Спробуй прямо зараз! Зручний перегляд популярних фільмів та бронювання квитків на концерти та події. Також дізнайся про планети нашої Сонячної системи та їхні цікаві факти. І найдивовижні тварини світу, їхні особливості та магічні історії.">
     <meta name="keywords" content="онлайн тести, кмітливість, логіка, перевірка навичок, розвиток мислення, планети, сонячна система , тварини, дивовижні тварини, магічні історії">
+    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="films.css">
 </head>
 <body>
@@ -37,24 +38,28 @@
 
         </button>
     </header>
-    <main>
-        <section>
-        <div class="question">
-            <p><strong>Питання 1:</strong>У мене є чотири сині кулі та чотири зелені кулі. Скільки куль у мене?</p>
-            <button onclick="ToggleAnswer('answer1')">Показати відповідь</button>
-            <p id="answer1" style="display: none;">Відповідь: 8 куль</p>
-        </div>
-        <div class="question">
-            <p><strong>Питання 2:</strong>Яке число йде наступним у послідовності: 2, 4, 8, 16, ...?</p>
-            <button onclick="ToggleAnswer('answer2')">Показати відповідь</button>
-            <p id="answer2" style="display: none;">Відповідь: 32</p>
-        </div>
-        <div class="question">
-
-            <p><strong>Питання 3:</strong>Яке число є наступним у послідовності: 1, 1, 2, 3, 5, 8, ...?</p>
-            <button onclick="ToggleAnswer('answer3')">Показати відповідь</button>
-            <p id="answer3" style="display: none;">Відповідь: 13</p>
-        </div>
+    <main class="tests-main">
+        <section class="tests-intro" aria-labelledby="tests-heading">
+            <p class="tests-eyebrow">Міні-виклик</p>
+            <h2 id="tests-heading">Перевір свою кмітливість</h2>
+            <p>Три короткі завдання на уважність і логіку. Обери відповідь, а потім перевір себе.</p>
+        </section>
+        <section class="question-grid" aria-label="Питання для перевірки кмітливості">
+            <div class="question">
+                <p><strong>Питання 1</strong><br>У мене є чотири сині кулі та чотири зелені кулі. Скільки куль у мене?</p>
+                <button onclick="ToggleAnswer('answer1')">Показати відповідь</button>
+                <p id="answer1" style="display: none;">Відповідь: 8 куль</p>
+            </div>
+            <div class="question">
+                <p><strong>Питання 2</strong><br>Яке число йде наступним у послідовності: 2, 4, 8, 16, ...?</p>
+                <button onclick="ToggleAnswer('answer2')">Показати відповідь</button>
+                <p id="answer2" style="display: none;">Відповідь: 32</p>
+            </div>
+            <div class="question">
+                <p><strong>Питання 3</strong><br>Яке число є наступним у послідовності: 1, 1, 2, 3, 5, 8, ...?</p>
+                <button onclick="ToggleAnswer('answer3')">Показати відповідь</button>
+                <p id="answer3" style="display: none;">Відповідь: 13</p>
+            </div>
         </section>
     </main>
     <footer>
